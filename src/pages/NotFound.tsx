@@ -11,7 +11,7 @@ const NotFound: React.FC = () => {
 				</div>
 				<h1 className={styles.heading}>404</h1>
 				<p className={styles.message}>
-					This page doesn't exist — but your learning journey does.
+					This page doesn't exist — but your tokens are still safe on the blockchain.
 				</p>
 				<div className={styles.actions}>
 					<Button

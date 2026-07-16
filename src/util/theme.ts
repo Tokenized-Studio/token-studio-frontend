@@ -19,7 +19,7 @@ export const getSystemTheme = (): Theme => {
 }
 
 export const getStoredTheme = (): Theme | null =>
-	storage.getItem("learnvault:theme", "safe")
+	storage.getItem("tokenstudio:theme", "safe")
 
 export const resolveTheme = (): Theme => getStoredTheme() ?? getSystemTheme()
 
@@ -50,6 +50,6 @@ export const applyTheme = (theme: Theme) => {
 }
 
 export const persistTheme = (theme: Theme) => {
-	storage.setItem("learnvault:theme", theme)
+	storage.setItem("tokenstudio:theme", theme)
 	applyTheme(theme)
 }

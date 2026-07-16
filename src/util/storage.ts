@@ -4,9 +4,7 @@ type Schema = {
 	walletNetwork: string
 	networkPassphrase: string
 	walletType: string
-	"learnvault:theme": "light" | "dark"
-	"learnvault:onboarding-complete": boolean
-	"learnvault:onboarding-track": string
+	"tokenstudio:theme": "light" | "dark"
 }
 
 class TypedStorage<T> {
@@ -86,7 +84,7 @@ class TypedStorage<T> {
 		try {
 			const parsed = JSON.parse(item)
 
-			if (key === "learnvault:theme") {
+			if (key === "tokenstudio:theme") {
 				if (parsed === "light" || parsed === "dark") {
 					return parsed as T[U]
 				}

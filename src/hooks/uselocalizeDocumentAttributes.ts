@@ -20,8 +20,8 @@ export function useLocalizeDocumentAttributes() {
 
 		// Localize document title when translation key exists
 		try {
-			const title = t("app_title", { defaultValue: "LearnVault" })
-			if (title && title !== "LearnVault") {
+			const title = t("app_title", { defaultValue: "TokenStudio" })
+			if (title && title !== "TokenStudio") {
 				document.title = title
 			}
 		} catch {

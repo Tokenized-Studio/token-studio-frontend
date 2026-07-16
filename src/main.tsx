@@ -38,7 +38,7 @@ initSentry({
 // Issue #61 — FOUC prevention: apply theme before first render
 ;(function () {
 	try {
-		const saved = localStorage.getItem("learnvault:theme")
+		const saved = localStorage.getItem("tokenstudio:theme")
 		const theme: string = saved
 			? (JSON.parse(saved) as string)
 			: window.matchMedia("(prefers-color-scheme: dark)").matches

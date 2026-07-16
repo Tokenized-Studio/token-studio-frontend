@@ -1,8 +1,7 @@
-import { Button, Icon, Text, Modal, Profile } from "@stellar/design-system"
+import { Button, Icon, Text } from "@stellar/design-system"
 import { useState } from "react"
 import { useTranslation } from "react-i18next"
 import { motion } from "framer-motion"
-import { Link } from "react-router-dom"
 import ConfirmDialog from "./ConfirmDialog"
 import { useWallet } from "../hooks/useWallet"
 
@@ -39,6 +38,8 @@ export const WalletButton = () => {
 		)
 	}
 
+	const xlmBalance = balances?.xlm?.balance ?? "0"
+
 	return (
 		<div
 			style={{
@@ -49,15 +50,15 @@ export const WalletButton = () => {
 				opacity: isPending || isReconnecting ? 0.6 : 1,
 			}}
 		>
-			<Text as="div" size="sm">
-				{t("wallet.balance", { amount: balances?.lrn?.balance ?? "-" })}
+			<Text as="div" size="sm" className="hidden lg:block">
+				{t("wallet.balance", { amount: xlmBalance })}
 			</Text>
 
 			<div id="modalContainer">
 				{showDisconnectModal && (
 					<ConfirmDialog
 						title="Disconnect Wallet"
-						description={`You are currently connected as ${address}. Are you sure you want to disconnect? Any unsaved progress may be lost.`}
+						description={`You are currently connected as ${address.slice(0, 6)}...${address.slice(-6)}. Are you sure you want to disconnect?`}
 						confirmLabel={t("wallet.disconnect")}
 						cancelLabel={t("wallet.cancel")}
 						onConfirm={() => void handleDisconnect()}
@@ -77,7 +78,7 @@ export const WalletButton = () => {
 						Wallet
 					</span>
 					<span className="text-[13px] font-black text-white/90 tracking-tight">
-						{balances?.lrn?.balance ?? "0"} LRN
+						{xlmBalance} XLM
 					</span>
 				</div>
 				
@@ -89,8 +90,6 @@ export const WalletButton = () => {
 					/>
 				</div>
 			</motion.button>
-
-
 		</div>
 	)
 }

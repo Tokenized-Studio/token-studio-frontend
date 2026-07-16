@@ -1,5 +1,5 @@
 {
-  "name": "learnvault-frontend",
+  "name": "tokenstudio-frontend",
   "type": "module",
   "version": "0.0.1",
   "private": true,
@@ -8,34 +8,15 @@
   },
   "scripts": {
     "dev": "npm start",
-    "dev:docker": "docker compose --profile frontend up --build",
-    "dev:docker:clean": "docker compose --profile frontend down --volumes --remove-orphans",
-    "dev:server": "npm run dev --prefix server",
     "dev:ui": "vite",
-    "start": "node scripts/start-dev.mjs",
-    "start:full": "concurrently --kill-others-on-fail --names stellar,vite -c gray,green --pad-prefix \"stellar scaffold watch --build-clients\" \"vite\"",
+    "start": "vite",
     "build": "vite build",
-    "generate:clients": "bash scripts/generate-clients.sh",
-    "install:contracts": "if ls packages/*/package.json > /dev/null 2>&1; then npm install --workspaces && npm run build --workspaces --if-present; else echo 'No contract client packages found. Run: npm run generate:clients'; fi",
     "preview": "vite preview",
     "lint": "eslint .",
-    "test:e2e": "playwright test",
-    "test:responsive": "playwright test e2e/responsive-layout.spec.ts",
     "format": "prettier . --write",
-    "docs:generate": "npm run docs:generate --prefix server",
-    "prepare": "command -v husky >/dev/null 2>&1 && husky || true",
     "typecheck": "tsc",
-    "test": "cargo test --workspace",
-    "test:frontend": "vitest run",
-    "test:contracts": "cargo test --workspace",
-    "test:watch": "cargo watch -x 'test --workspace'",
-    "test:coverage": "vitest run --coverage",
-    "i18n:scan": "npx i18next-scanner --config ./i18next-scanner.config.js",
-    "i18n:pseudo": "node scripts/generate-pseudo-locale.mjs"
+    "test:frontend": "vitest run"
   },
-  "workspaces": [
-    "packages/*"
-  ],
   "dependencies": {
     "@creit.tech/stellar-wallets-kit": "^2.0.1",
     "@rolldown/binding-darwin-x64": "^1.1.1",

@@ -1,17 +1,42 @@
 {
-	"home": {
-		"heroTitle": "Yay! Upo kwenye Stellar!"
-	},
 	"nav": {
-		"contractExplorer": "Mtafiti wa Mikataba",
-		"dashboard": "Dashibodi",
-		"courses": "Kozi"
+		"dashboard": "Dashboard",
+		"createToken": "Create Token",
+		"tokenExplorer": "Explorer",
+		"docs": "Docs",
+		"github": "GitHub",
+		"twitter": "Twitter",
+		"discord": "Discord"
 	},
-	"usdc": {
-		"getTestUSDC": "Pata USDC ya Majaribio",
-		"minting": "Inachapisha...",
-		"mintSuccess": "Umefanikiwa kuchapisha {{amount}} USDC kwa {{address}}...",
-		"mintError": "Hitilafu katika kuchapisha USDC: {{error}}",
-		"tooltip": "Pata tokeni {{amount}} za USDC za majaribio kwa ajili ya kujaribu michango na shughuli za hazina"
+	"home": {
+		"heroTitle": "Deploy Stellar Tokens in Seconds",
+		"heroDesc": "TokenStudio is a no-code / low-code dashboard to design, mint, deploy, and manage custom tokens on the Stellar blockchain. Sign transactions with your wallet, configure advanced authorization flags, and track live creations.",
+		"ctaCreate": "Create a Token",
+		"ctaExplore": "Explore Deployed Tokens"
+	},
+	"connect": {
+		"connectWallet": "Connect Wallet",
+		"fund": "Fund Account",
+		"faucetLoading": "Funding...",
+		"funded": "Account funded successfully!",
+		"fundErrorDetail": "Error funding: {{detail}}",
+		"alreadyFunded": "Account is already funded",
+		"local": "Local",
+		"networkConnect": "Connect your wallet using this network.",
+		"networkMismatch": "Wallet is on {{wallet}}, connect to {{app}} instead."
+	},
+	"network": {
+		"testnetWarning": "You are on Stellar Testnet — tokens have no real value",
+		"futurenetWarning": "You are on Stellar Futurenet — experimental network for testing",
+		"localWarning": "You are on Local Network — for development only"
+	},
+	"wallet": {
+		"loading": "Loading...",
+		"connect": "Connect Wallet",
+		"balance": "Balance: {{amount}} XLM",
+		"connectedAs": "Connected as ",
+		"disconnectPrompt": ". Do you want to disconnect?",
+		"disconnect": "Disconnect",
+		"cancel": "Cancel"
 	}
 }

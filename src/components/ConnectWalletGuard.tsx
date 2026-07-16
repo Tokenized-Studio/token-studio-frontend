@@ -20,7 +20,7 @@ export default function ConnectWalletGuard({
 					Connect your wallet to continue
 				</h2>
 				<p className="mt-3 text-sm text-white/70">
-					LearnVault needs a connected Stellar wallet before you can access this
+					TokenStudio needs a connected Stellar wallet before you can access this
 					section.
 				</p>
 				<div className="mt-6 flex justify-center">

@@ -47,7 +47,7 @@ export default class ErrorBoundary extends Component<Props, State> {
 				: "An unexpected error occurred. Please try again."
 
 			const errorId = this.state.errorId || "UNKNOWN"
-			const mailtoLink = `mailto:support@learnvault.xyz?subject=Error Report [${errorId}]&body=Message: ${encodeURIComponent(friendlyMessage)}%0D%0AStack: ${encodeURIComponent(this.state.error?.stack || "")}`
+			const mailtoLink = `mailto:support@tokenstudio.org?subject=Error Report [${errorId}]&body=Message: ${encodeURIComponent(friendlyMessage)}%0D%0AStack: ${encodeURIComponent(this.state.error?.stack || "")}`
 
 			return (
 				<div

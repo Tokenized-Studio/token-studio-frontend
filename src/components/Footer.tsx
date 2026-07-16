@@ -4,15 +4,15 @@ import { LanguageSelector } from "./LanguageSelector"
 const SOCIAL_LINKS = [
 	{
 		key: "github" as const,
-		href: "https://github.com/bakeronchain/learnvault",
+		href: "https://github.com/tokenised-studio/tokenstudio-frontend",
 	},
 	{
 		key: "twitter" as const,
-		href: "https://twitter.com/LearnVaultDAO",
+		href: "https://twitter.com/TokenStudio",
 	},
 	{
 		key: "discord" as const,
-		href: "https://discord.gg/learnvault",
+		href: "https://discord.gg/tokenstudio",
 	},
 ]
 
@@ -22,22 +22,19 @@ export default function Footer() {
 
 	return (
 		<footer className="mt-24 border-t border-white/5">
-			{/* Top accent line */}
 			<div className="h-px w-full bg-linear-to-r from-transparent via-brand-cyan/20 to-transparent" />
 
 			<div className="max-w-6xl mx-auto px-6 sm:px-8 py-10">
 				<div className="flex flex-col sm:flex-row items-center justify-between gap-8">
-					{/* Brand */}
 					<div className="flex items-center gap-3 shrink-0">
-						<div className="w-7 h-7 bg-linear-to-br from-brand-cyan to-brand-blue rounded-lg flex items-center justify-center font-black text-[9px] shadow-lg shadow-brand-cyan/20">
-							LV
+						<div className="w-7 h-7 bg-linear-to-br from-brand-cyan to-brand-blue rounded-lg flex items-center justify-center font-black text-xs shadow-lg shadow-brand-cyan/20 text-white">
+							TS
 						</div>
 						<span className="text-sm font-black tracking-widest uppercase text-white/50">
-							LearnVault
+							TokenStudio
 						</span>
 					</div>
 
-					{/* Nav links */}
 					<nav
 						className="flex items-center gap-6 flex-wrap justify-center"
 						aria-label="Footer"
@@ -55,22 +52,20 @@ export default function Footer() {
 						))}
 					</nav>
 
-					{/* Right side: language + Soroban badge */}
 					<div className="flex items-center gap-4 shrink-0">
 						<LanguageSelector />
 						<div className="flex items-center gap-2 px-3 py-1.5 glass rounded-xl border border-white/5">
 							<span className="w-1.5 h-1.5 bg-brand-emerald rounded-full animate-pulse shrink-0" />
 							<span className="text-[10px] font-black uppercase tracking-[2px] text-white/30 whitespace-nowrap">
-								Powered by Soroban
+								Powered by Stellar
 							</span>
 						</div>
 					</div>
 				</div>
 
-				{/* Bottom copyright */}
 				<div className="mt-8 pt-6 border-t border-white/5 text-center">
 					<p className="text-[11px] text-white/20 uppercase tracking-widest font-semibold">
-						© {year} LearnVault DAO. All Rights Reserved.
+						© {year} TokenStudio. All Rights Reserved.
 					</p>
 				</div>
 			</div>

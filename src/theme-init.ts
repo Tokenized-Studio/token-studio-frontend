@@ -1,4 +1,4 @@
-const storageKey = "learnvault:theme"
+const storageKey = "tokenstudio:theme"
 const root = document.documentElement
 
 const themeClassNames = {
