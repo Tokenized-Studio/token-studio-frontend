@@ -1,6 +1,6 @@
 ---
-name: "🚀 Good First Issue: Help LearnVault!"
-about: "A starter issue for new contributors to help improve LearnVault."
+name: "🚀 Good First Issue: Help tokenstudio-frontend!"
+about: "A starter issue for new contributors to help improve tokenstudio-frontend."
 title: "[Good First Issue] <describe your improvement or bug>"
 labels: ["good first issue", "help wanted", "contribution"]
 assignees: ""
@@ -8,7 +8,7 @@ assignees: ""
 
 ## Summary
 
-This issue is open for new contributors to help improve LearnVault! You can pick
+This issue is open for new contributors to help improve tokenstudio-frontend! You can pick
 any of the following tasks or suggest your own improvement.
 
 ## Tasks You Can Help With
@@ -32,8 +32,8 @@ any of the following tasks or suggest your own improvement.
 
 - [ ] I have read the contributing guidelines
 - [ ] I have checked for existing issues
-- [ ] I am opening this issue to help LearnVault grow!
+  - [ ] I am opening this issue to help tokenstudio-frontend grow!
 
 ---
 
-_Thank you for your interest in contributing to LearnVault!_
+_Thank you for your interest in contributing to tokenstudio-frontend!_

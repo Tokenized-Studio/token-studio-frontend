@@ -14,7 +14,10 @@ function run(command, args, name) {
 	})
 
 	child.on("error", (error) => {
-		console.error(`[learnvault] Failed to start ${name}:`, error.message)
+		console.error(
+			`[tokenstudio-frontend] Failed to start ${name}:`,
+			error.message,
+		)
 		process.exit(1)
 	})
 
@@ -37,8 +40,8 @@ if (hasStellarCli()) {
 	run("stellar", ["scaffold", "watch", "--build-clients"], "stellar")
 } else {
 	console.warn(
-		"[learnvault] Stellar CLI not found. Starting frontend only.\n" +
-			"[learnvault] Install with: npm install -g @stellar/stellar-cli",
+		"[tokenstudio-frontend] Stellar CLI not found. Starting frontend only.\n" +
+			"[tokenstudio-frontend] Install with: npm install -g @stellar/stellar-cli",
 	)
 }
 

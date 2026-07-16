@@ -22,12 +22,12 @@
     <polygon points="28,18 38,23 28,28 18,23" fill="url(#iconGradL)"/>
     <line x1="38" y1="23" x2="38" y2="30" stroke="url(#iconGradL)" stroke-width="1.5" stroke-linecap="round"/>
     <circle cx="38" cy="31" r="1.5" fill="#00b85c"/>
-    <text x="28" y="33" text-anchor="middle" font-family="Inter, sans-serif" font-size="5" font-weight="700" fill="#ffffff" opacity="0.9">LRN</text>
+    <text x="28" y="33" text-anchor="middle" font-family="Inter, sans-serif" font-size="5" font-weight="700" fill="#ffffff" opacity="0.9">TKN</text>
   </g>
 
   <!-- Wordmark -->
-  <text x="64" y="40" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.5" fill="url(#textGradL)">LearnVault</text>
+  <text x="64" y="40" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.5" fill="url(#textGradL)">TokenStudio</text>
 
   <!-- Tagline -->
-  <text x="65" y="54" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="400" letter-spacing="2" fill="#1a1a2e" opacity="0.5">LEARN · EARN · GET FUNDED</text>
+  <text x="65" y="54" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="400" letter-spacing="1" fill="#1a1a2e" opacity="0.5">NO-CODE STELLAR TOKEN STUDIO</text>
 </svg>

@@ -251,7 +251,7 @@ describe("NavBar component", () => {
 		expect(screen.getByTestId("theme-toggle")).toBeInTheDocument()
 	})
 
-	it("renders LearnVault home link", () => {
+	it("renders TokenStudio home link", () => {
 		render(
 			<MemoryRouter>
 				<NavBar />
@@ -259,7 +259,7 @@ describe("NavBar component", () => {
 		)
 
 		expect(
-			screen.getByRole("link", { name: /learnvault home/i }),
+			screen.getByRole("link", { name: /tokenstudio home/i }),
 		).toBeInTheDocument()
 	})
 

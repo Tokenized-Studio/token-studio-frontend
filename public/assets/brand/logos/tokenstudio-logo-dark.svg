@@ -26,12 +26,12 @@
     <line x1="38" y1="23" x2="38" y2="30" stroke="url(#iconGrad)" stroke-width="1.5" stroke-linecap="round"/>
     <circle cx="38" cy="31" r="1.5" fill="#00ff80"/>
     <!-- LRN token hint -->
-    <text x="28" y="33" text-anchor="middle" font-family="Inter, sans-serif" font-size="5" font-weight="700" fill="#05070a" opacity="0.85">LRN</text>
+    <text x="28" y="33" text-anchor="middle" font-family="Inter, sans-serif" font-size="5" font-weight="700" fill="#05070a" opacity="0.85">TKN</text>
   </g>
 
   <!-- Wordmark -->
-  <text x="64" y="40" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.5" fill="url(#textGrad)">LearnVault</text>
+  <text x="64" y="40" font-family="Inter, system-ui, sans-serif" font-size="26" font-weight="800" letter-spacing="-0.5" fill="url(#textGrad)">TokenStudio</text>
 
   <!-- Tagline -->
-  <text x="65" y="54" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="400" letter-spacing="2" fill="#ffffff" opacity="0.45">LEARN · EARN · GET FUNDED</text>
+  <text x="65" y="54" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="400" letter-spacing="1" fill="#ffffff" opacity="0.45">NO-CODE STELLAR TOKEN STUDIO</text>
 </svg>

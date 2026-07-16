@@ -1,5 +1,5 @@
 name: Bug report
-description: Report something that is broken in LearnVault.
+description: Report something that is broken in tokenstudio-frontend.
 title: "[Bug]: "
 labels:
   - bug

@@ -2,7 +2,7 @@
  * components/SkeletonLoader.tsx
  *
  * Issue #44 — Add skeleton loading screens and empty state components
- * bakeronchain/learnvault
+ * tokenstudio-frontend
  *
  * Reusable skeleton and empty state primitives for all data-dependent pages.
  * Uses CSS pulse/shimmer animation. No external libraries.
@@ -186,7 +186,7 @@ export const NoProposalsEmptyState: React.FC = () => (
 	<EmptyState
 		icon="🏛️"
 		title="No active proposals"
-		description="The governance board is quiet. Be the first to shape the future of LearnVault."
+		description="The governance board is quiet. Be the first to shape the future of TokenStudio."
 		ctaLabel="Be the first to submit a proposal"
 		ctaHref="/dao"
 	/>

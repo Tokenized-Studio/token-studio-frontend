@@ -23,4 +23,4 @@ assignees: ""
 
 ---
 
-_Thank you for contributing to LearnVault!_
+_Thank you for contributing to tokenstudio-frontend!_

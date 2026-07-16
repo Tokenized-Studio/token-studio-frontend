@@ -65,15 +65,15 @@ describe("Footer component", () => {
 
 		expect(screen.getByRole("link", { name: /github/i })).toHaveAttribute(
 			"href",
-			"https://github.com/bakeronchain/learnvault",
+			"https://github.com/tokenised-studio/tokenstudio-frontend",
 		)
 		expect(screen.getByRole("link", { name: /twitter/i })).toHaveAttribute(
 			"href",
-			"https://twitter.com/LearnVaultDAO",
+			"https://twitter.com/TokenStudio",
 		)
 		expect(screen.getByRole("link", { name: /discord/i })).toHaveAttribute(
 			"href",
-			"https://discord.gg/learnvault",
+			"https://discord.gg/tokenstudio",
 		)
 	})
 
@@ -88,14 +88,14 @@ describe("Footer component", () => {
 		expect(screen.getByText(new RegExp(currentYear))).toBeInTheDocument()
 	})
 
-	it("renders the LearnVault brand name", () => {
+	it("renders the TokenStudio brand name", () => {
 		render(
 			<MemoryRouter>
 				<Footer />
 			</MemoryRouter>,
 		)
 
-		const matches = screen.getAllByText(/learnvault/i)
+		const matches = screen.getAllByText(/tokenstudio/i)
 		expect(matches.length).toBeGreaterThan(0)
 	})
 
@@ -131,13 +131,13 @@ describe("Footer component", () => {
 		expect(screen.getByTestId("language-selector")).toBeInTheDocument()
 	})
 
-	it("copyright text includes LearnVault DAO", () => {
+	it("copyright text includes TokenStudio", () => {
 		render(
 			<MemoryRouter>
 				<Footer />
 			</MemoryRouter>,
 		)
 
-		expect(screen.getByText(/learnvault dao/i)).toBeInTheDocument()
+		expect(screen.getByText(/tokenstudio/i)).toBeInTheDocument()
 	})
 })

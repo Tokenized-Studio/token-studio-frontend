@@ -1,6 +1,6 @@
 ---
 name: "Documentation Improvement"
-about: "Suggest improvements to LearnVault documentation."
+about: "Suggest improvements to tokenstudio-frontend documentation."
 title: "[Docs] <describe your suggestion>"
 labels: ["documentation", "help wanted"]
 assignees: ""
@@ -20,4 +20,4 @@ Add any other context or screenshots about the documentation suggestion here.
 
 ---
 
-_Thank you for helping improve LearnVault docs!_
+_Thank you for helping improve tokenstudio-frontend docs!_

@@ -37,7 +37,7 @@ jobs:
           else
             echo "STAGING_URL repository variable is not set; running Lighthouse against local preview."
             npm run build
-            npm run preview -- --host 127.0.0.1 --port 4173 --strictPort > /tmp/learnvault-preview.log 2>&1 &
+            npm run preview -- --host 127.0.0.1 --port 4173 --strictPort > /tmp/tokenstudio-frontend-preview.log 2>&1 &
             PREVIEW_PID=$!
             npx wait-on http://127.0.0.1:4173
             npx @lhci/cli@0.15.x autorun --collect.url="http://127.0.0.1:4173"

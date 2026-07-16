@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # generate-clients.sh
-# Generates TypeScript contract bindings for all six LearnVault Soroban contracts.
+# Generates TypeScript contract bindings for TokenStudio Soroban contracts.
 # Run this after deploying contracts and populating contract IDs in .env.
 set -euo pipefail
 
