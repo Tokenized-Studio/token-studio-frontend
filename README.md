@@ -2,49 +2,96 @@
 
 <div align="center">
 
-![Token Studio Logo](public/assets/brand/logos/token-studio-logo.svg)
+![Token Studio Hero Banner](public/assets/brand/hero.png)
 
-### Create, Deploy & Manage Custom Tokens on Stellar & Soroban
+# 🪙 Token Studio
 
-A lightweight, intuitive interface for tokenized workflows.
+### Design, Deploy & Manage Custom Tokens on Stellar & Soroban
 
-[![Built on Stellar](https://img.shields.io/badge/Built%20on-Stellar-purple)](https://stellar.org)
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
-[![Tests](https://img.shields.io/badge/Tests-Vitest-green)](https://vitest.dev)
+A premium, visual, zero-code interface to configure and launch custom tokens on
+the Stellar network.
+
+[![Built on Stellar](https://img.shields.io/badge/Built%20on-Stellar-7C3AED?style=for-the-badge&logo=stellar&logoColor=white)](https://stellar.org)
+[![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-2563EB.svg?style=for-the-badge)](https://opensource.org/licenses/Apache-2.0)
+
+[Explore Features](#-features) • [View Screenshots](#-screenshots) •
+[Quick Start](#-quick-start) • [Architecture](#-architecture) •
+[Documentation](#-documentation)
 
 </div>
 
 ---
 
+## 📖 Introduction
+
+**Token Studio** is a Web3 frontend application designed to democratize
+tokenization on the Stellar blockchain. By leveraging Stellar Classic Assets and
+native Soroban Smart Contracts, creators, developers, and enterprises can
+configure, deploy, and manage custom tokens in seconds without writing a single
+line of smart contract code.
+
+Built with **React 19**, **Vite**, **Tailwind CSS**, and the **Stellar SDK**, it
+offers a fully responsive, localized, and accessible interface optimized for
+both desktop and mobile devices.
+
+---
+
 ## ✨ Features
 
-| Feature                           | Description                                                       |
-| --------------------------------- | ----------------------------------------------------------------- |
-| 🎨 **Intuitive Token Creator**    | User-friendly interface for designing and deploying custom tokens |
-| 🔐 **Wallet Integration**         | Connect securely via Freighter, Albedo, and other Stellar wallets |
-| 📊 **Token Management Dashboard** | Monitor, manage, and oversee token deployments                    |
-| 🌙 **Dark Mode**                  | Beautiful light and dark theme support                            |
-| 🌐 **Multi-Language**             | Localized UI for global audiences                                 |
-| ♿ **Accessible**                 | WCAG-compliant with semantic HTML and keyboard navigation         |
+| Feature                         | Description                               | Key Capabilities                                            |
+| :------------------------------ | :---------------------------------------- | :---------------------------------------------------------- |
+| 🎨 **Intuitive Token Creator**  | Step-by-step visual creation wizard       | Classic & Soroban tokens, supply cap, custom metadata.      |
+| 🔐 **Universal Wallet Connect** | Secure authentication and signing         | Freighter, Albedo, and Ledger hardware wallet support.      |
+| 📊 **Token Dashboard**          | Comprehensive token registry and explorer | Live transaction history, supply management, auth controls. |
+| 🛡️ **Advanced Auth Control**    | Manage regulatory flags directly on-chain | Mintable, burnable, clawback, and auth-required flags.      |
+| 🌗 **Premium Dark Theme**       | Cozy, glassmorphism-based design system   | Custom light & dark modes compliant with brand aesthetics.  |
+| 🌐 **Multi-Language Support**   | Full internationalization (i18n)          | Seamlessly switch between localized interfaces.             |
+| ♿ **Accessibility (a11y)**     | WCAG-compliant frontend                   | Full semantic HTML, ARIA tags, and keyboard navigation.     |
 
 ---
 
 ## 📸 Screenshots
 
-### Dashboard
+### 📊 Token Management Dashboard
 
-![Token Studio Dashboard](public/assets/screenshots/dashboard.png) _Manage all
-your tokens in one place_
+![Token Studio Dashboard](public/assets/screenshots/dashboard.png) _A
+high-fidelity mockup of the Token Studio Dashboard, featuring wallet status,
+token volume trends, and custom deployed assets._
 
-### Token Creator
+### 🪙 Token Creator Wizard
 
-![Token Creator Interface](public/assets/screenshots/token-creator.png)
-_Step-by-step token creation workflow_
+![Token Creator Interface](public/assets/screenshots/token-creator.png) _A
+step-by-step wizard to customize token parameters, select token engines
+(Soroban/Classic), and toggle flags._
 
-### Wallet Integration
+### 🔌 Wallet Integration
 
-![Wallet Connection Modal](public/assets/screenshots/wallet-modal.png) _Secure
-wallet connection interface_
+![Wallet Connection Modal](public/assets/screenshots/wallet-modal.png) _Clean,
+modal overlay for connecting Freighter, Albedo, or Ledger hardware wallets to
+interact with the Stellar network._
+
+---
+
+## ⚙️ Architecture & Workflow
+
+Token Studio operates as a pure client-side application that securely constructs
+transactions and delegates signing authority to user-controlled Stellar wallets.
+
+```mermaid
+graph TD
+    User([User / Creator]) -->|Interacts with UI| TS[Token Studio Frontend]
+    TS -->|Requests Signature| Wallet[Freighter / Albedo Wallet]
+    Wallet -.->|Approves Transaction| TS
+    TS -->|Broadcasts Transaction| Horizon[Stellar Horizon / RPC Node]
+    Horizon -->|Executes Classic Mint/Burn| StellarClassic[Stellar Classic Assets]
+    Horizon -->|Invokes WASM Smart Contract| Soroban[Soroban Smart Contracts]
+
+    style TS fill:#2563EB,stroke:#333,stroke-width:2px,color:#fff
+    style Wallet fill:#7C3AED,stroke:#333,stroke-width:2px,color:#fff
+    style Horizon fill:#06B6D4,stroke:#333,stroke-width:2px,color:#fff
+```
 
 ---
 
@@ -52,205 +99,157 @@ wallet connection interface_
 
 ### Prerequisites
 
-- Node.js 18+ and npm/yarn
-- A Stellar wallet (Freighter recommended)
+- **Node.js** 18+ (LTS recommended)
+- **npm** or **yarn**
+- A Stellar wallet browser extension installed (e.g.,
+  [Freighter Wallet](https://www.freighter.app/))
 
-### Installation
+### Setup & Installation
 
-1. **Install dependencies**
+1. **Clone the Repository**
+
+   ```bash
+   git clone https://github.com/tokenised-studio/tokenstudio-frontend.git
+   cd tokenstudio-frontend
+   ```
+
+2. **Install Project Dependencies**
 
    ```bash
    npm ci
    ```
 
-2. **Configure environment**
+3. **Configure Environment Variables**
 
    ```bash
    cp .env.example .env
    ```
 
-   Update `.env` with your network configuration.
+   _Edit `.env` and set your preferred network configurations (testnet or
+   mainnet) and RPC nodes._
 
-3. **Start development server**
+4. **Run the Development Server**
 
    ```bash
-   npm run dev
+   npm run start
    ```
 
-   Open [http://localhost:5173](http://localhost:5173) (or configured port).
+   _The application will boot up at
+   [http://localhost:5173](http://localhost:5173)._
 
-4. **Build for production**
+5. **Build for Production**
    ```bash
    npm run build
    ```
+   _Compiles and minifies assets into the `dist/` directory, optimized for
+   immediate deployment (e.g., Vercel, Netlify)._
 
 ---
 
-## 🏗️ Tech Stack
+## 🛠️ Tech Stack
 
-- **Framework:** React 18 with TypeScript
-- **Build:** Vite
-- **Testing:** Vitest (unit), Playwright (E2E)
-- **Styling:** CSS Modules
-- **Wallet Integration:** Stellar SDK
-- **i18n:** i18next
-- **Error Tracking:** Sentry
+- **Core Framework:** React 19 (Functional components, hooks) & TypeScript
+- **Build & Dev Tooling:** Vite 8 (Ultra-fast HMR and bundling)
+- **Styling System:** CSS Modules & Tailwind CSS (Utility classes and custom
+  theme configurations)
+- **Web3 Integrations:** `@stellar/stellar-sdk` &
+  `@creit.tech/stellar-wallets-kit`
+- **Animations:** Framer Motion (Fluid transitions, card animations, and page
+  fades)
+- **Charting & Analytics:** Recharts (Dynamic asset analytics and token metrics)
+- **i18n & Localization:** i18next (Multi-language translations engine)
+- **Telemetry & Error Reporting:** Sentry Browser
 
 ---
 
-## 🧪 Testing & Quality
+## 🧪 Testing & Quality Assurance
 
-**Run all tests:**
+Ensure code reliability and consistency by running the automated testing suite:
 
 ```bash
-# Unit tests (Vitest)
+# Run Unit & Integration Tests (Vitest)
 npm run test:frontend
 
-# E2E tests (Playwright)
-npm run test:e2e
+# Run E2E Tests (Playwright)
+npx playwright test
 
-# Lint & format
+# Check TypeScript compilations
+npm run typecheck
+
+# Code Formatting & Linting Check
 npm run lint
 npm run format
 ```
 
-**Continuous Integration:** All tests and linters run automatically on PR via
-GitHub Actions (`.github/workflows/`).
-
 ---
 
-## 📚 Documentation
-
-- **[Brand Guide](BRAND_GUIDE.md)** — Visual identity, typography, and design
-  guidelines
-- **[Contributing Guide](CONTRIBUTING.md)** — Development workflows and best
-  practices
-- **[Security Policy](SECURITY.md)** — Reporting vulnerabilities responsibly
-
----
-
-## 📂 Project Structure
+## 📂 Project Directory Structure
 
 ```
-src/
-├── components/        # Reusable React components
-├── pages/             # Page-level components (routes)
-├── hooks/             # Custom React hooks
-├── lib/               # Utilities and APIs
-├── locales/           # i18n translations
-├── providers/         # Context providers (wallet, network, etc.)
-├── types/             # TypeScript definitions
-└── utils/             # Helper functions
-
-public/assets/
-├── brand/             # Logos and brand assets
-└── screenshots/       # App UI screenshots (for docs)
-
-.github/workflows/     # CI/CD pipelines
+tokenstudio-frontend/
+├── src/
+│   ├── components/        # Reusable global UI elements (Buttons, Modals, Forms)
+│   ├── pages/             # Route-level page components (Home, Dashboard, Creator)
+│   ├── hooks/             # Custom React Hooks (useWallet, useTokenOperations)
+│   ├── lib/               # Network clients, API setup, and global utility integrations
+│   ├── locales/           # Translation dictionaries for multi-language support (i18n)
+│   ├── providers/         # Global Context Providers (WalletContext, ThemeContext)
+│   ├── types/             # Common TypeScript interfaces & declarations
+│   └── utils/             # Helper utilities, parsing tools, and formatting scripts
+├── public/
+│   └── assets/
+│       ├── brand/         # Logos, icons, and hero illustrations
+│       └── screenshots/   # App previews for documentation
+├── .github/workflows/     # CI/CD pipeline declarations
+└── tsconfig.json          # TypeScript compilation settings
 ```
-
----
-
-## 🔑 Key Commands
-
-```bash
-# Development
-npm run dev              # Start dev server
-npm run build            # Production build
-npm run preview          # Preview production build
-
-# Testing
-npm run test:frontend    # Run unit tests
-npm run test:e2e         # Run E2E tests
-npm run coverage         # Test coverage report
-
-# Quality
-npm run lint             # ESLint check
-npm run format           # Format code with Prettier
-
-# Utilities
-npm run generate:clients # Generate blockchain clients
-git show --name-only     # View last commit changes
-```
-
----
-
-## 🌍 Localization
-
-Token Studio supports multiple languages (see `src/locales/`). To add a new
-language:
-
-1. Create `src/locales/[lang-code].json`
-2. Add translations matching the English (`en.json`) structure
-3. Update `i18n.ts` with the new language
 
 ---
 
 ## 🎨 Design System
 
-Token Studio follows a cohesive design system. Refer to
-[BRAND_GUIDE.md](BRAND_GUIDE.md) for:
+Token Studio adheres to a premium Web3 design scheme utilizing custom neon
+accents on dark backgrounds. For detailed guidelines regarding:
 
-- Color palette & accessibility
-- Typography guidelines
-- Component patterns
-- Brand usage rules
+- Typography, font scales, and primary sizes (Inter font family)
+- The brand color palette (Brand Blue `#2563EB`, Accent Aqua `#06B6D4`, Deep
+  Purple `#7C3AED`)
+- Interface components, padding standards, and form layouts
 
----
-
-## 🔗 Blockchain Integration
-
-Connects to:
-
-- **Stellar Network** — Main and testnet
-- **Soroban Contracts** — Smart contract interaction
-
-Wallets supported:
-
-- Freighter
-- Albedo
-- Other Stellar-compatible signers
+Please refer to the **[Brand Guide](BRAND_GUIDE.md)**.
 
 ---
 
-## 📝 Repository History
+## 🌍 Internationalization
 
-Previously named "learnvault" — all references have been updated to
-`tokenstudio-frontend`. Full git history is retained.
+Adding a new language translation is straightforward:
 
----
-
-## 📄 License
-
-Licensed under [Apache License 2.0](LICENSE).
+1. Create a translation JSON file in `src/locales/` (e.g., `es.json` for
+   Spanish).
+2. Populate it with translations matching the keys inside `src/locales/en.json`.
+3. Register the new language code in `src/i18n.ts`.
 
 ---
 
 ## 🤝 Contributing
 
-Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for
-guidelines on:
-
-- Code style and linting
-- Branch naming conventions
-- Pull request process
-- Testing requirements
+Contributions are welcome! If you'd like to improve Token Studio, please review
+our **[Contributing Guide](CONTRIBUTING.md)** first. For security-related
+issues, consult the **[Security Policy](SECURITY.md)**.
 
 ---
 
-## ❓ Support & Feedback
+## 📄 License
 
-- 🐛 **Bug Reports:** Open an issue with reproduction steps
-- 💡 **Feature Requests:** Discuss in issues or project discussions
-- 📧 **Security Issues:** See [SECURITY.md](SECURITY.md) for responsible
-  disclosure
+This project is licensed under the Apache License 2.0 - see the
+**[LICENSE](LICENSE)** file for details.
 
 ---
 
 <div align="center">
 
-**Built with ❤️ on Stellar**
+**Created with ❤️ by the Token Studio Team**
 
-[⬆ Back to top](#token-studio-frontend)
+[⬆ Back to Top](#token-studio-frontend)
 
 </div>
